@@ -1,0 +1,12 @@
+<h2>Add Hotel Item</h2>
+
+<form method="POST">
+{% csrf_token %}    
+
+Name: <input type="text" name="name"><br><br>
+Price: <input type="number" name="price"><br><br>
+Category: <input type="text" name="category"><br><br>
+
+<button type="submit">Add Item</button>
+
+</form>
